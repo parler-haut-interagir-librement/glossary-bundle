@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=af3f7733247ab3fbbbdbcc7af9ec2955875be8089a9a07a0a96ee687ff70c1cf -->
+<!-- phil-dev source-sha256=23c0cedf31a0bf2219ca53262d0ee86d43ccfc96add1f5f714d3a88fd1d56925 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/glossary-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `symfony/routing` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les
+  versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/routing` `CVE-2026-149619`,
+  `CVE-2026-149620` et `CVE-2026-149621`.
 
 ## 0.1.0-alpha - 2026-12-02
 
