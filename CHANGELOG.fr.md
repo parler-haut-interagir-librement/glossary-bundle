@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=432f602c59e69c5e6ead2c5d527edc6d81629d3af3f1b268b67eec5113d65765 -->
+<!-- phil-dev source-sha256=ed838727d400cdb35b704cabf4dc7c6edd21375b94bbc11221649fef730c9fa9 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/glossary-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-22
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.1.2-alpha - 2026-12-18
 
